@@ -1,5 +1,7 @@
 # Amadeus Portable · Windows x64
 
+**最新版本：v1.1.0（2026-12-18）** · Gitee 说明页：https://gitee.com/natural-birth/amedeus-installation-package
+
 Amadeus 桌面版整合包的公开下载仓库。仓库只提供经检查的安装包与使用说明，不包含任何个人配置、账号数据、API Key、聊天记录或记忆。
 
 ## 下载
@@ -44,6 +46,7 @@ Get-FileHash .\Amadeus-Portable-Windows-x64.zip -Algorithm SHA256
 - 本地 GPT-SoVITS 语音（可选）与云端 TTS/ASR（可选）；
 - 陪伴小卡片中的 **C 学习（Dev-C++ 伴学）**：需要本机另行安装 Embarcadero Dev-C++ 6.3；可一键接入/恢复；
 - 陪伴小卡片中的 **B 站陪看**：内嵌窗口，读取标题/简介、可见字幕、弹幕、评论，并可选择“看画面”；只读，不会自动发弹幕/评论；
+- 快捷小卡片与壁纸输入栏均可调节 AI 语音音量；
 - 其他整合包原有功能。
 
 ## 隐私说明
